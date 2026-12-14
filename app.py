@@ -27,7 +27,7 @@ FEATURES = [
 
 @st.cache_data
 def load_data():
-    data = pd.read_csv("dataset.csv")
+    data = pd.read_csv("mlprojectdataset.csv")
 
     data = data.drop_duplicates(
         subset="track_id"
